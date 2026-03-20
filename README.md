@@ -141,8 +141,11 @@ Conversion\ Rate = \frac{Conversions}{Visiteurs}
 La version **B** améliore significativement le taux de conversion.
 
 ✔️ Gain mesurable (+17%)
+
 ✔️ Résultat statistiquement significatif
+
 ✔️ Impact positif sur plusieurs segments
+
 ✔️ Performance stable dans le temps
 
 👉 **Recommandation : déployer la version B**
